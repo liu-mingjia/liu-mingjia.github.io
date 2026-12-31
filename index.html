@@ -4,41 +4,65 @@
 <meta name="robots" content="noindex">
 <title>Mingjia Liu 刘名嘉 | Statistics, UCAS</title>
 <style>
-body{margin:auto;width:min(88%,960px);background:#f8f7f1;color:#152e37;font:18px/1.6 system-ui}
-header,footer{display:flex;justify-content:space-between;align-items:center;padding:24px 0;font:14px system-ui;letter-spacing:.06em}
-main{border-block:1px solid #a9b9b4;padding:clamp(50px,12vh,125px) 0;position:relative}
-h1{font:normal clamp(52px,9vw,98px)/1 Georgia;letter-spacing:-.055em;margin:22px 0}
-strong{font:normal 24px serif;letter-spacing:.22em}
-a{color:#076960;text-underline-offset:5px;overflow-wrap:anywhere}
-p{max-width:490px;margin:32px 0}svg{width:39%;position:absolute;right:0;top:15%;z-index:-1}
-@media(max-width:940px){svg{width:170px;top:0;opacity:.32}p{font-size:16px}}
-main{padding:64px 0 55px}svg{top:6%;width:36%}
-h2{font:32px Georgia;margin:0 0 20px}
-section{padding:36px 0 22px;border-bottom:1px solid #a9b9b4}
-article{display:grid;grid-template-columns:24% 1fr;align-items:baseline;padding:16px 0;border-top:1px solid #dce1db}
-small{font-size:15px;color:#41615f}
-h3{margin:0;font-size:19px;font-weight:550}
-button{font:inherit;border:1px solid #a9b9b4;background:transparent;color:#076960;padding:7px 15px;border-radius:20px;cursor:pointer}
-button:hover{background:#e3eee8}
+*{box-sizing:border-box}
+body{margin:auto;width:min(88%,1060px);color:#142e43;background:#fafaf7;font:17px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+header,footer,nav{display:flex;align-items:center;gap:24px}
+header,footer{justify-content:space-between;padding:22px 0;font-size:14px}
+header>a{display:flex;align-items:center;gap:12px;color:inherit;font-weight:650}
+header>a:before{content:"ML";font:italic 21px Georgia;letter-spacing:-2px;background:#143a50;color:white;border-radius:50%;padding:9px 10px 9px 7px}
+a,button{color:#136a70;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+button{background:transparent;font:inherit;border:1px solid #acc4c3;border-radius:24px;padding:5px 15px;cursor:pointer}
+button:hover{background:#e1efec}
+main{position:relative;border-block:1px solid #ccd7d6;padding:65px 0}
+h1,h2{font:normal clamp(52px,7vw,88px)/1.08 Georgia,serif;letter-spacing:-.05em;margin:10px 0 22px}
+strong{font:22px serif;letter-spacing:.24em;color:#116c71}
+p{max-width:54%;margin:0 0 24px;color:#364e61}
+p a{border-bottom:1px solid #96bbb7}
+main>a,main>div{font-size:15px;font-weight:550;overflow-wrap:anywhere}
+main>a:before{content:"✉";margin-right:9px}
+svg{position:absolute;width:43%;right:0;top:50%;transform:translateY(-50%)}
+section{display:grid;grid-template-columns:26% 1fr;padding:40px 0 20px}
+h2{font-size:37px;margin:0;letter-spacing:-.035em}
+article{grid-column:2;display:flex;justify-content:space-between;flex-direction:row-reverse;gap:14px;font-size:15px;color:#486072;padding:20px 0;border-bottom:1px solid #dce3e3}
+article:first-of-type{padding-top:0}
+article:last-child{border:0}
+small{font:14px/2 system-ui;color:#166d70;white-space:nowrap;font-variant-numeric:tabular-nums}
+h3{font:600 18px/1.5 system-ui;color:#142e43;margin:0 0 4px}
+footer{border-top:1px solid #ccd7d6;color:#506776}
 html:lang(en) [data-zh],html:lang(zh) [data-en]{display:none}
-@media(max-width:940px){svg{width:155px;top:0}}
-@media(max-width:700px){article{display:block}h3{margin:5px 0}main{padding:42px 0}article{font-size:16px}}
+@media(max-width:900px){section{display:block}h2{margin-bottom:25px}nav{gap:14px}}
+@media(max-width:700px){main{padding:35px 0 0}svg{position:static;display:block;transform:none;width:min(100%,350px);margin:0 auto}p{max-width:none}article{display:block}nav{gap:10px}header{font-size:13px;gap:6px}header>a{gap:5px}button{padding:4px 9px}section{padding-top:28px}body{font-size:16px}}
 </style>
-<header><a href="https://www.ucas.ac.cn/">UCAS</a><button onclick="document.documentElement.lang=document.documentElement.lang==='en'?'zh':'en'"><span data-en lang="zh">中文</span><span data-zh lang="en">English</span></button></header>
+<header><a href="https://www.ucas.ac.cn/">UCAS</a><nav><a href="https://openreview.net/profile?id=~Mingjia_Liu2">OpenReview ↗</a><button onclick="document.documentElement.lang=document.documentElement.lang==='en'?'zh':'en'"><span data-en lang="zh">中文</span><span data-zh lang="en">English</span></button></nav></header>
 <main>
-<svg viewBox="0 0 360 360" aria-hidden="true" fill="none" stroke="#42968c" stroke-width="1"><g transform="rotate(-40 180 180)" id="density"></g></svg>
-<script>
-const g=document.querySelector('#density');
-for(let i=1;i<=19;i++){
-const e=document.createElementNS(g.namespaceURI,'ellipse');
-Object.entries({cx:180,cy:180,rx:i*9.6,ry:i*4.5,opacity:1-i*.038}).forEach(([k,v])=>e.setAttribute(k,v));g.append(e)}
-</script>
+
 <strong lang="zh">刘名嘉</strong>
 <h1>Mingjia Liu</h1>
 <p data-en>I’m a master’s student in statistics at the <a href="https://sem.ucas.ac.cn/">School of Economics and Management</a>, University of Chinese Academy of Sciences. My advisor is <a href="https://people.ucas.ac.cn/~0074833">Professor Zhengjun Zhang</a>.</p>
 <p data-zh>我在中国科学院大学<a href="https://sem.ucas.ac.cn/">经济与管理学院</a>攻读统计学硕士学位，导师为<a href="https://people.ucas.ac.cn/~0074833">张正军教授</a>。</p>
 <a href="mailto:liumingjia25@mails.ucas.ac.cn">liumingjia25@mails.ucas.ac.cn</a>
 <div style="margin-top:10px">ORCID iD · <a rel="me" href="https://orcid.org/0009-0008-1213-1952">0009-0008-1213-1952</a></div>
+<svg viewBox="0 0 460 330" aria-hidden="true" id="plot"></svg>
+<script>
+const plot=document.getElementById('plot');
+function draw(tag,attrs){
+ const n=document.createElementNS(plot.namespaceURI,tag);
+ for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);
+ plot.append(n);
+}
+for(let j=0;j<=52;j++){
+ const z=j/52, points=[];
+ for(let i=0;i<=160;i++){
+  const x=i/160;
+  const bell=(a,b,w,h)=>Math.exp(-(((x-a)/w)**2+((z-b)/h)**2));
+  const y=181*bell(.38,.42,.19,.32)+104*bell(.72,.65,.15,.27);
+  points.push((16+x*328+z*96).toFixed(1)+','+(181+z*122-x*42-y).toFixed(1));
+ }
+ draw('polyline',{points:points.join(' '),stroke:j<25?'#17536b':'#138882',fill:'#fafaf7','stroke-width':1.25,opacity:.7+.3*z});
+}
+draw('circle',{cx:328,cy:68,r:27,fill:'#e89d66'});
+</script>
 </main>
 <section>
 <h2 data-en>Education</h2><h2 data-zh>教育经历</h2>
